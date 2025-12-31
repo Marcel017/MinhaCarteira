@@ -1,0 +1,149 @@
+/* Variaveis de Cores Premium */
+:root {
+    --bg-dark: #121214;
+    --bg-card: #202024;
+    --text-primary: #e1e1e6;
+    --text-secondary: #a8a8b3;
+    --primary-color: #8257e5;
+    /* Roxo moderno */
+    --accent-green: #04d361;
+    --accent-red: #f75a68;
+    --border-color: #323238;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--bg-card) !important;
+    border-bottom: 1px solid var(--border-color);
+    padding: 1rem 2rem;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: var(--text-primary) !important;
+    letter-spacing: -0.5px;
+}
+
+.brand-icon {
+    color: var(--primary-color);
+}
+
+/* Cards */
+.card-custom {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.5rem;
+    transition: transform 0.2s;
+}
+
+.card-custom:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-color);
+}
+
+.card-title {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.card-value {
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+/* Tabela */
+.table-custom {
+    background-color: var(--bg-card);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table-custom th {
+    background-color: #29292e;
+    color: var(--text-secondary);
+    border: none;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+}
+
+.table-custom td {
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+    border-bottom: 1px solid var(--border-color);
+    vertical-align: middle;
+}
+
+/* Badges */
+.badge-compra {
+    background-color: rgba(4, 211, 97, 0.1);
+    color: var(--accent-green);
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+}
+
+.badge-venda {
+    background-color: rgba(247, 90, 104, 0.1);
+    color: var(--accent-red);
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+}
+
+/* Botões */
+.btn-primary-custom {
+    background-color: var(--primary-color);
+    color: white;
+    border: 2px solid var(--primary-color);
+    padding: 0.8rem 1.5rem;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-primary-custom:hover,
+.btn-primary-custom:focus,
+.btn-primary-custom:active {
+    background-color: transparent !important;
+    color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+    outline: none !important;
+    box-shadow: 0 0 0 3px rgba(130, 87, 229, 0.3) !important;
+    /* Glow elegante */
+}
+
+/* Modal */
+.modal-content {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+}
+
+.modal-header,
+.modal-footer {
+    border-color: var(--border-color);
+}
+
+.form-control,
+.form-select {
+    background-color: #121214;
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #121214;
+    color: white;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(130, 87, 229, 0.2);
+}
